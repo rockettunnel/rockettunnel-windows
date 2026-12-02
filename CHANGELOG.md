@@ -5,6 +5,11 @@ All notable changes to **RocketTunnel for Windows** are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/). Each entry is
 tagged with its release version and build number (`version#build`).
 
+## 3.2.0 (build 41)
+- Improved overall stability and reliability.
+- Optimized energy consumption for better battery life.
+- Fixed an issue that could cause unexpected VPN disconnections.
+
 ## 3.1.2 (build 39)
 
 ### Added
